@@ -1,0 +1,12 @@
+{
+  "_id": "* (ID automático de MongoDB, ej. String)",
+  "titulo": "String obligatorio (ej. nombre corto del artículo/servicio)",
+  "descripcion": "String obligatorio (detalle del anuncio)",
+  "precio": "Number obligatorio (valor numérico, ej. 0 o mayor)",
+  "categoria": "String obligatorio (ej. catálogo definido por el equipo)",
+  "estado": "String obligatorio con catálogo/enum (ej. disponible | reservado | vendido)",
+  "municipio": "String obligatorio con catálogo/enum (ej. Torreón | Gómez Palacio | Lerdo | Matamoros)",
+  "contacto": "String obligatorio (teléfono, WhatsApp o nombre de contacto)",
+  "creadoPor": "* (ID del usuario autenticado que lo creó)",
+  "createdAt": "* (Fecha automática de creación)"
+}
