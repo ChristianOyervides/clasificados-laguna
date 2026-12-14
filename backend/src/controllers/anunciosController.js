@@ -19,7 +19,7 @@ export async function listarAnuncios(req, res, next) {
 
         if (precioMax !== undefined && precioMax !== '') {
             const maxNumerico = Number(precioMax);
-            if(Number,isNaN(maxNumerico) || maxNumerico < 0) {
+            if(Number.isNaN(maxNumerico) || maxNumerico < 0) {
                 return res.status(400).json({
                     message: 'precioMax debe ser un número válido mayor o igual  a 0',
                 });
